@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang = "es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rick & Morty API</title>
+    <link rel="stylesheet" href="styles.css">
+    
+</head>
+<body>
+    <div id="intro-banner">
+  <img src="Rick-And-Morty-PNG-High-Quality-Image.png" alt="Rick rick-and-morty-png" />
+</div>
+    <header>
+        <h1> Explorador Rick & Morty </h1>
+        <div class="barra-interactiva"></div>
+        <input type="text" id="search" placeholder="Buscar personaje..." aria-label="">
+        <button id="boton-aleatorio">✨ Personaje Aleatorio</button>
+        <button id="activar-caos">🎙️ Modo Caótico</button>
+    </header>
+
+<section id="panel-filtros">
+  <h2>🔍 Filtrar por atributo</h2>
+  <div class="grupo-filtros">
+    <button data-type="species" data-value="Human">Humanos</button>
+    <button data-type="species" data-value="Alien">Aliens</button>
+    <button data-type="status" data-value="Alive">Vivos 🧬</button>
+    <button data-type="status" data-value="Dead">Muertos 💀</button>
+    <button data-type="gender" data-value="Male">Hombres</button>
+    <button data-type="gender" data-value="Female">Mujeres</button>
+  </div>
+</section>
+
+<div id="imagen-recompensa" style="margin-top: 1rem;"></div>
+
+<div id="fondo-portales"></div>
+
+
+<section id="zona-trivial">
+  <h2>🧠 ¿Quién eres? — Modo Adivinador</h2>
+  <div id="trivial-contenido">
+   
+  </div>
+  <button id="iniciar-trivial">🔮 Iniciar pregunta</button>
+</section>
+
+    <div id="personaje-aleatorio"></div>
+    <main id= "contenedor-personajes"> </main>
+        
+    <script src="scripts.js"></script>
+</body>
+
+<footer>
+  <p>Datos obtenidos desde <a href="https://rickandmortyapi.com/" target="_blank">Rick and Morty API</a></p>
+</footer>
+
+
+</html>
